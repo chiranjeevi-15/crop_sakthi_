@@ -1,0 +1,251 @@
+[
+  {
+    "id": 1,
+    "name": "Late Blight",
+    "crop": "Potato/Tomato",
+    "pathogen": "Phytophthora infestans",
+    "severity": "High",
+    "symptoms": [
+      "Dark brown/black lesions on leaves",
+      "White mold on underside of leaves in humid conditions",
+      "Rapidly spreading water-soaked spots",
+      "Tuber rot with granular brown discoloration"
+    ],
+    "causes": [
+      "Cool, wet weather (15-20°C)",
+      "High humidity (>90%)",
+      "Poor air circulation",
+      "Infected seed tubers"
+    ],
+    "treatment": [
+      "Apply copper-based fungicides (Bordeaux mixture)",
+      "Remove and destroy infected plants immediately",
+      "Improve field drainage",
+      "Use resistant varieties like Kufri Jyoti",
+      "Avoid overhead irrigation"
+    ],
+    "prevention": [
+      "Use certified disease-free seed",
+      "Practice 3-year crop rotation",
+      "Maintain good air circulation between plants",
+      "Monitor weather forecasts for blight-favorable conditions"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bacterial Leaf Blight",
+    "crop": "Rice",
+    "pathogen": "Xanthomonas oryzae",
+    "severity": "High",
+    "symptoms": [
+      "Water-soaked to yellow-orange stripes on leaf blades",
+      "Leaves dry out and turn white/grey",
+      "Wilting of seedlings (kresek)",
+      "Milky or opaque droplets on leaf surface"
+    ],
+    "causes": [
+      "Warm temperatures (25-34°C)",
+      "High humidity and frequent rain",
+      "Excess nitrogen fertilization",
+      "Wounds from wind or insects"
+    ],
+    "treatment": [
+      "Apply streptomycin sulfate + tetracycline spray",
+      "Drain excess water from fields",
+      "Reduce nitrogen application",
+      "Use copper oxychloride as preventive spray"
+    ],
+    "prevention": [
+      "Use resistant varieties (IR64, Pusa Basmati)",
+      "Balanced fertilization (avoid excess N)",
+      "Clean field tools and equipment",
+      "Remove crop residues after harvest"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Powdery Mildew",
+    "crop": "Wheat/Grapes/Mango",
+    "pathogen": "Erysiphe graminis / Uncinula necator",
+    "severity": "Medium",
+    "symptoms": [
+      "White powdery fungal growth on leaves",
+      "Yellow patches on upper leaf surface",
+      "Premature leaf drop",
+      "Stunted growth and reduced yield"
+    ],
+    "causes": [
+      "Moderate temperatures (15-25°C)",
+      "High humidity but dry leaf surface",
+      "Dense planting",
+      "Excess nitrogen"
+    ],
+    "treatment": [
+      "Spray sulfur-based fungicides (wettable sulfur)",
+      "Apply Karathane or Bavistin",
+      "Neem oil spray as organic alternative",
+      "Remove severely infected plant parts"
+    ],
+    "prevention": [
+      "Ensure adequate plant spacing",
+      "Use resistant varieties",
+      "Avoid excessive nitrogen fertilization",
+      "Apply preventive sulfur dust"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Rust",
+    "crop": "Wheat/Coffee",
+    "pathogen": "Puccinia triticina / Hemileia vastatrix",
+    "severity": "High",
+    "symptoms": [
+      "Orange-brown pustules on leaves",
+      "Powdery rust-colored spores when touched",
+      "Yellowing and drying of leaves",
+      "Severe yield reduction"
+    ],
+    "causes": [
+      "Moderate temperatures (15-22°C)",
+      "High moisture/dew",
+      "Wind-borne spore dispersal",
+      "Susceptible varieties"
+    ],
+    "treatment": [
+      "Apply propiconazole or tebuconazole fungicide",
+      "Spray Mancozeb at first sign",
+      "Remove volunteer plants",
+      "Use Triazole-based systemic fungicides"
+    ],
+    "prevention": [
+      "Plant rust-resistant varieties",
+      "Early sowing to avoid peak rust season",
+      "Monitor fields weekly during risk period",
+      "Remove alternate hosts (barberry bushes)"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Mosaic Virus",
+    "crop": "Sugarcane/Papaya/Cotton",
+    "pathogen": "Various viruses (TMV, CMV, SCMV)",
+    "severity": "Medium",
+    "symptoms": [
+      "Mosaic pattern of light/dark green on leaves",
+      "Leaf curling and distortion",
+      "Stunted plant growth",
+      "Reduced fruit/cane size"
+    ],
+    "causes": [
+      "Aphid and whitefly transmission",
+      "Infected planting material",
+      "Mechanical transmission via tools",
+      "Weed hosts nearby"
+    ],
+    "treatment": [
+      "No direct cure — remove infected plants",
+      "Control aphid/whitefly vectors with Imidacloprid",
+      "Spray neem oil to repel vectors",
+      "Use reflective mulches to deter aphids"
+    ],
+    "prevention": [
+      "Use virus-free certified planting material",
+      "Control insect vectors early",
+      "Remove weeds that serve as virus reservoirs",
+      "Sterilize pruning tools between plants"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Fusarium Wilt",
+    "crop": "Banana/Cotton/Chickpea",
+    "pathogen": "Fusarium oxysporum",
+    "severity": "Very High",
+    "symptoms": [
+      "Yellowing of older leaves first",
+      "Wilting despite adequate water",
+      "Brown discoloration of vascular tissue",
+      "Stunting and eventual plant death"
+    ],
+    "causes": [
+      "Soil-borne fungus surviving for years",
+      "Warm soil temperatures (25-30°C)",
+      "Acidic to neutral soil pH",
+      "Poor drainage and waterlogging"
+    ],
+    "treatment": [
+      "Apply Trichoderma viride biocontrol agent",
+      "Soil drenching with Carbendazim",
+      "Solarize soil before planting",
+      "Apply lime to raise soil pH above 7"
+    ],
+    "prevention": [
+      "Use resistant varieties (Grand Naine for banana)",
+      "Practice long crop rotation (5+ years)",
+      "Improve soil drainage",
+      "Add organic amendments to boost beneficial microbes"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Anthracnose",
+    "crop": "Mango/Grapes/Papaya",
+    "pathogen": "Colletotrichum gloeosporioides",
+    "severity": "Medium",
+    "symptoms": [
+      "Dark sunken spots on fruits",
+      "Brown/black spots on leaves and stems",
+      "Flower blight and drop",
+      "Post-harvest fruit rot"
+    ],
+    "causes": [
+      "Warm, humid conditions (25-30°C)",
+      "Rain splash spreading spores",
+      "Wounds from insects or mechanical damage",
+      "Dense canopy with poor air circulation"
+    ],
+    "treatment": [
+      "Spray Carbendazim or Thiophanate-methyl",
+      "Copper oxychloride preventive spray",
+      "Hot water treatment of fruits (52°C for 10 min)",
+      "Prune infected branches"
+    ],
+    "prevention": [
+      "Proper tree spacing for air circulation",
+      "Pre-harvest fungicide spray schedule",
+      "Careful handling to avoid fruit injury",
+      "Field sanitation — remove fallen fruits"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Bollworm Infestation",
+    "crop": "Cotton",
+    "pathogen": "Helicoverpa armigera (pest)",
+    "severity": "Very High",
+    "symptoms": [
+      "Bore holes in cotton bolls",
+      "Frass (excrement) near bore holes",
+      "Shedding of squares and young bolls",
+      "Reduced lint quality and yield"
+    ],
+    "causes": [
+      "Warm temperatures favoring pest reproduction",
+      "Mono-cropping of cotton",
+      "Excessive pesticide killing natural enemies",
+      "Late planting"
+    ],
+    "treatment": [
+      "Release Trichogramma egg parasitoids",
+      "Spray NPV (Nuclear Polyhedrosis Virus)",
+      "Apply Spinosad or Emamectin benzoate",
+      "Install pheromone traps for monitoring"
+    ],
+    "prevention": [
+      "Plant Bt cotton varieties",
+      "Maintain refuge plots (non-Bt cotton)",
+      "Early planting to avoid peak pest period",
+      "Intercropping with trap crops (pigeon pea)"
+    ]
+  }
+]

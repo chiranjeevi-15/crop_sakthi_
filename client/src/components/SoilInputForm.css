@@ -1,0 +1,68 @@
+.soil-input-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.soil-section-title {
+  font-size: var(--text-lg);
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.soil-sliders-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.soil-slider-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.soil-slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.soil-slider-label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.soil-slider-value {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  font-family: var(--font-display);
+}
+
+.soil-slider-track-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.soil-slider-range {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  color: var(--text-dim);
+}
+
+.soil-properties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  .soil-sliders-grid { grid-template-columns: 1fr; }
+  .soil-properties-grid { grid-template-columns: 1fr; }
+}

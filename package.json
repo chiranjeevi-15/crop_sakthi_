@@ -1,0 +1,23 @@
+{
+  "name": "crop-recommendation-system",
+  "version": "1.0.0",
+  "description": "AI-Based Crop Recommendation System for Farmers",
+  "private": true,
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && node db/seed.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "agriculture",
+    "ai",
+    "crop-recommendation",
+    "farming"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^10.0.4"
+  }
+}

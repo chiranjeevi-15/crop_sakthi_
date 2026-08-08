@@ -1,0 +1,199 @@
+.crop-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.crop-card:hover {
+  border-color: var(--border-default);
+  box-shadow: var(--shadow-glow);
+}
+
+.crop-card-top {
+  border-color: rgba(255, 202, 40, 0.3);
+  background: rgba(255, 202, 40, 0.05);
+}
+
+.crop-card-top:hover {
+  border-color: rgba(255, 202, 40, 0.5);
+  box-shadow: 0 0 25px rgba(255, 202, 40, 0.15);
+}
+
+.crop-card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  cursor: pointer;
+}
+
+.crop-card-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(76, 175, 80, 0.1);
+  border-radius: var(--radius-md);
+}
+
+.crop-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.crop-card-title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.crop-card-title-row h3 {
+  font-size: var(--text-lg);
+  font-family: var(--font-display);
+}
+
+.crop-card-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.crop-card-demand {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.crop-card-confidence {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.crop-card-confidence-value {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  color: var(--color-primary-400);
+  line-height: 1;
+}
+
+.crop-card-confidence-label {
+  font-size: var(--text-xs);
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.crop-card-expand {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.crop-card-expand:hover {
+  color: var(--text-primary);
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.crop-card-bar {
+  padding: 0 var(--space-5) var(--space-3);
+}
+
+.crop-card-details {
+  padding: 0 var(--space-5) var(--space-5);
+  border-top: 1px solid var(--border-subtle);
+  margin-top: var(--space-2);
+  padding-top: var(--space-5);
+}
+
+.crop-card-description {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.crop-card-stats {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.crop-card-stat {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  background: var(--bg-tertiary);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+}
+
+.crop-card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-5);
+}
+
+.crop-card-scores {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.crop-card-scores h4,
+.crop-card-reasoning h4 {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.crop-card-radar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.crop-card-reasoning ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.crop-card-reasoning li {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  padding-left: var(--space-4);
+  position: relative;
+}
+
+.crop-card-reasoning li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--color-primary-500);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .crop-card-grid { grid-template-columns: 1fr; }
+  .crop-card-header { flex-wrap: wrap; }
+  .crop-card-confidence { order: -1; width: 100%; text-align: left; display: flex; gap: var(--space-2); align-items: baseline; }
+}

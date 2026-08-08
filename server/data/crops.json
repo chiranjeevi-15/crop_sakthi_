@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "name": "Rice",
+    "icon": "🌾",
+    "category": "Cereal",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 60, "max": 100, "ideal": 80 },
+      "P": { "min": 35, "max": 65, "ideal": 48 },
+      "K": { "min": 35, "max": 55, "ideal": 40 },
+      "temperature": { "min": 20, "max": 35, "ideal": 27 },
+      "humidity": { "min": 70, "max": 95, "ideal": 82 },
+      "ph": { "min": 5.5, "max": 7.5, "ideal": 6.5 },
+      "rainfall": { "min": 150, "max": 300, "ideal": 236 }
+    },
+    "description": "Rice is the staple food crop of India, requiring abundant water and warm climate.",
+    "growingPeriod": "120-150 days",
+    "waterRequirement": "High",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 2,
+    "name": "Wheat",
+    "icon": "🌾",
+    "category": "Cereal",
+    "season": "Rabi",
+    "idealConditions": {
+      "N": { "min": 60, "max": 100, "ideal": 80 },
+      "P": { "min": 45, "max": 75, "ideal": 60 },
+      "K": { "min": 55, "max": 85, "ideal": 70 },
+      "temperature": { "min": 12, "max": 25, "ideal": 18 },
+      "humidity": { "min": 40, "max": 70, "ideal": 55 },
+      "ph": { "min": 6.0, "max": 7.5, "ideal": 6.8 },
+      "rainfall": { "min": 50, "max": 120, "ideal": 85 }
+    },
+    "description": "Wheat is a major rabi crop grown in cooler climates with moderate water.",
+    "growingPeriod": "100-120 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 3,
+    "name": "Maize",
+    "icon": "🌽",
+    "category": "Cereal",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 60, "max": 100, "ideal": 80 },
+      "P": { "min": 40, "max": 70, "ideal": 55 },
+      "K": { "min": 15, "max": 35, "ideal": 25 },
+      "temperature": { "min": 18, "max": 32, "ideal": 25 },
+      "humidity": { "min": 55, "max": 80, "ideal": 65 },
+      "ph": { "min": 5.5, "max": 7.5, "ideal": 6.5 },
+      "rainfall": { "min": 60, "max": 110, "ideal": 85 }
+    },
+    "description": "Maize is a versatile cereal used for food, feed, and industrial purposes.",
+    "growingPeriod": "90-120 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "High"
+  },
+  {
+    "id": 4,
+    "name": "Chickpea",
+    "icon": "🫘",
+    "category": "Pulse",
+    "season": "Rabi",
+    "idealConditions": {
+      "N": { "min": 20, "max": 60, "ideal": 40 },
+      "P": { "min": 55, "max": 85, "ideal": 68 },
+      "K": { "min": 75, "max": 85, "ideal": 80 },
+      "temperature": { "min": 15, "max": 30, "ideal": 22 },
+      "humidity": { "min": 14, "max": 20, "ideal": 17 },
+      "ph": { "min": 6.0, "max": 8.0, "ideal": 7.0 },
+      "rainfall": { "min": 60, "max": 100, "ideal": 80 }
+    },
+    "description": "Chickpea is a protein-rich pulse crop that fixes atmospheric nitrogen.",
+    "growingPeriod": "90-120 days",
+    "waterRequirement": "Low",
+    "marketDemand": "High"
+  },
+  {
+    "id": 5,
+    "name": "Kidney Beans",
+    "icon": "🫘",
+    "category": "Pulse",
+    "season": "Rabi",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 20 },
+      "P": { "min": 55, "max": 75, "ideal": 68 },
+      "K": { "min": 15, "max": 25, "ideal": 20 },
+      "temperature": { "min": 15, "max": 25, "ideal": 20 },
+      "humidity": { "min": 18, "max": 25, "ideal": 22 },
+      "ph": { "min": 5.5, "max": 7.0, "ideal": 6.0 },
+      "rainfall": { "min": 60, "max": 120, "ideal": 80 }
+    },
+    "description": "Kidney beans thrive in cool climates and well-drained soils.",
+    "growingPeriod": "90-120 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "Moderate"
+  },
+  {
+    "id": 6,
+    "name": "Pigeon Peas",
+    "icon": "🫛",
+    "category": "Pulse",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 22 },
+      "P": { "min": 55, "max": 75, "ideal": 68 },
+      "K": { "min": 15, "max": 25, "ideal": 20 },
+      "temperature": { "min": 20, "max": 35, "ideal": 28 },
+      "humidity": { "min": 30, "max": 70, "ideal": 50 },
+      "ph": { "min": 5.0, "max": 7.5, "ideal": 6.5 },
+      "rainfall": { "min": 60, "max": 150, "ideal": 100 }
+    },
+    "description": "Pigeon peas are drought-tolerant pulses that improve soil fertility.",
+    "growingPeriod": "120-180 days",
+    "waterRequirement": "Low",
+    "marketDemand": "High"
+  },
+  {
+    "id": 7,
+    "name": "Moth Beans",
+    "icon": "🫘",
+    "category": "Pulse",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 15, "max": 30, "ideal": 22 },
+      "P": { "min": 45, "max": 65, "ideal": 55 },
+      "K": { "min": 15, "max": 25, "ideal": 20 },
+      "temperature": { "min": 24, "max": 38, "ideal": 32 },
+      "humidity": { "min": 30, "max": 65, "ideal": 48 },
+      "ph": { "min": 6.0, "max": 8.0, "ideal": 7.0 },
+      "rainfall": { "min": 25, "max": 60, "ideal": 45 }
+    },
+    "description": "Moth beans are highly drought-resistant, ideal for arid regions.",
+    "growingPeriod": "60-90 days",
+    "waterRequirement": "Very Low",
+    "marketDemand": "Moderate"
+  },
+  {
+    "id": 8,
+    "name": "Mung Bean",
+    "icon": "🫛",
+    "category": "Pulse",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 25 },
+      "P": { "min": 40, "max": 65, "ideal": 55 },
+      "K": { "min": 15, "max": 25, "ideal": 20 },
+      "temperature": { "min": 25, "max": 38, "ideal": 30 },
+      "humidity": { "min": 55, "max": 90, "ideal": 75 },
+      "ph": { "min": 6.0, "max": 7.5, "ideal": 6.5 },
+      "rainfall": { "min": 40, "max": 100, "ideal": 65 }
+    },
+    "description": "Mung bean is a short-duration pulse crop popular across India.",
+    "growingPeriod": "60-75 days",
+    "waterRequirement": "Low",
+    "marketDemand": "High"
+  },
+  {
+    "id": 9,
+    "name": "Black Gram",
+    "icon": "🫘",
+    "category": "Pulse",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 30, "max": 50, "ideal": 40 },
+      "P": { "min": 55, "max": 75, "ideal": 65 },
+      "K": { "min": 15, "max": 25, "ideal": 20 },
+      "temperature": { "min": 25, "max": 38, "ideal": 30 },
+      "humidity": { "min": 55, "max": 85, "ideal": 65 },
+      "ph": { "min": 6.0, "max": 7.5, "ideal": 7.0 },
+      "rainfall": { "min": 50, "max": 100, "ideal": 68 }
+    },
+    "description": "Black gram is an important pulse crop used in Indian cuisine (dal).",
+    "growingPeriod": "80-100 days",
+    "waterRequirement": "Low",
+    "marketDemand": "High"
+  },
+  {
+    "id": 10,
+    "name": "Lentil",
+    "icon": "🫘",
+    "category": "Pulse",
+    "season": "Rabi",
+    "idealConditions": {
+      "N": { "min": 15, "max": 30, "ideal": 22 },
+      "P": { "min": 55, "max": 75, "ideal": 65 },
+      "K": { "min": 15, "max": 25, "ideal": 20 },
+      "temperature": { "min": 15, "max": 28, "ideal": 22 },
+      "humidity": { "min": 35, "max": 70, "ideal": 55 },
+      "ph": { "min": 6.0, "max": 8.0, "ideal": 7.0 },
+      "rainfall": { "min": 30, "max": 60, "ideal": 45 }
+    },
+    "description": "Lentils are protein-rich pulses that grow well in cool, dry conditions.",
+    "growingPeriod": "90-120 days",
+    "waterRequirement": "Low",
+    "marketDemand": "High"
+  },
+  {
+    "id": 11,
+    "name": "Pomegranate",
+    "icon": "🍎",
+    "category": "Fruit",
+    "season": "Year-round",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 22 },
+      "P": { "min": 5, "max": 15, "ideal": 10 },
+      "K": { "min": 35, "max": 55, "ideal": 42 },
+      "temperature": { "min": 22, "max": 40, "ideal": 32 },
+      "humidity": { "min": 55, "max": 95, "ideal": 75 },
+      "ph": { "min": 6.0, "max": 8.0, "ideal": 7.0 },
+      "rainfall": { "min": 30, "max": 120, "ideal": 75 }
+    },
+    "description": "Pomegranate is a drought-tolerant fruit with high commercial value.",
+    "growingPeriod": "150-180 days",
+    "waterRequirement": "Low",
+    "marketDemand": "High"
+  },
+  {
+    "id": 12,
+    "name": "Banana",
+    "icon": "🍌",
+    "category": "Fruit",
+    "season": "Year-round",
+    "idealConditions": {
+      "N": { "min": 80, "max": 120, "ideal": 100 },
+      "P": { "min": 70, "max": 85, "ideal": 78 },
+      "K": { "min": 45, "max": 60, "ideal": 50 },
+      "temperature": { "min": 25, "max": 35, "ideal": 28 },
+      "humidity": { "min": 70, "max": 95, "ideal": 80 },
+      "ph": { "min": 5.5, "max": 7.0, "ideal": 6.5 },
+      "rainfall": { "min": 80, "max": 150, "ideal": 105 }
+    },
+    "description": "Banana is a tropical fruit requiring warm climate and rich soil.",
+    "growingPeriod": "300-365 days",
+    "waterRequirement": "High",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 13,
+    "name": "Mango",
+    "icon": "🥭",
+    "category": "Fruit",
+    "season": "Summer",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 22 },
+      "P": { "min": 15, "max": 35, "ideal": 28 },
+      "K": { "min": 25, "max": 45, "ideal": 32 },
+      "temperature": { "min": 24, "max": 38, "ideal": 31 },
+      "humidity": { "min": 45, "max": 75, "ideal": 55 },
+      "ph": { "min": 5.5, "max": 7.5, "ideal": 6.5 },
+      "rainfall": { "min": 50, "max": 120, "ideal": 95 }
+    },
+    "description": "Mango is the king of fruits, thriving in tropical/subtropical regions.",
+    "growingPeriod": "150-210 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 14,
+    "name": "Grapes",
+    "icon": "🍇",
+    "category": "Fruit",
+    "season": "Winter",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 22 },
+      "P": { "min": 120, "max": 145, "ideal": 132 },
+      "K": { "min": 195, "max": 210, "ideal": 200 },
+      "temperature": { "min": 15, "max": 35, "ideal": 25 },
+      "humidity": { "min": 75, "max": 85, "ideal": 82 },
+      "ph": { "min": 5.5, "max": 7.0, "ideal": 6.2 },
+      "rainfall": { "min": 60, "max": 80, "ideal": 70 }
+    },
+    "description": "Grapes require well-drained soil and warm, dry climate during fruiting.",
+    "growingPeriod": "150-180 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "High"
+  },
+  {
+    "id": 15,
+    "name": "Watermelon",
+    "icon": "🍉",
+    "category": "Fruit",
+    "season": "Summer",
+    "idealConditions": {
+      "N": { "min": 80, "max": 110, "ideal": 100 },
+      "P": { "min": 5, "max": 15, "ideal": 10 },
+      "K": { "min": 45, "max": 60, "ideal": 50 },
+      "temperature": { "min": 24, "max": 35, "ideal": 28 },
+      "humidity": { "min": 75, "max": 95, "ideal": 85 },
+      "ph": { "min": 6.0, "max": 7.0, "ideal": 6.5 },
+      "rainfall": { "min": 40, "max": 60, "ideal": 50 }
+    },
+    "description": "Watermelon thrives in hot climates with sandy, well-drained soil.",
+    "growingPeriod": "80-100 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "High"
+  },
+  {
+    "id": 16,
+    "name": "Muskmelon",
+    "icon": "🍈",
+    "category": "Fruit",
+    "season": "Summer",
+    "idealConditions": {
+      "N": { "min": 80, "max": 110, "ideal": 100 },
+      "P": { "min": 5, "max": 15, "ideal": 10 },
+      "K": { "min": 45, "max": 60, "ideal": 50 },
+      "temperature": { "min": 25, "max": 38, "ideal": 30 },
+      "humidity": { "min": 85, "max": 98, "ideal": 92 },
+      "ph": { "min": 6.0, "max": 7.0, "ideal": 6.5 },
+      "rainfall": { "min": 20, "max": 50, "ideal": 35 }
+    },
+    "description": "Muskmelon requires hot, dry weather and well-drained sandy loam soil.",
+    "growingPeriod": "80-100 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "Moderate"
+  },
+  {
+    "id": 17,
+    "name": "Apple",
+    "icon": "🍎",
+    "category": "Fruit",
+    "season": "Winter",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 22 },
+      "P": { "min": 120, "max": 145, "ideal": 132 },
+      "K": { "min": 195, "max": 210, "ideal": 200 },
+      "temperature": { "min": 8, "max": 25, "ideal": 15 },
+      "humidity": { "min": 85, "max": 98, "ideal": 92 },
+      "ph": { "min": 5.5, "max": 7.0, "ideal": 6.2 },
+      "rainfall": { "min": 100, "max": 140, "ideal": 113 }
+    },
+    "description": "Apple grows best in temperate, hilly regions with cold winters.",
+    "growingPeriod": "150-180 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 18,
+    "name": "Orange",
+    "icon": "🍊",
+    "category": "Fruit",
+    "season": "Winter",
+    "idealConditions": {
+      "N": { "min": 15, "max": 30, "ideal": 22 },
+      "P": { "min": 5, "max": 15, "ideal": 10 },
+      "K": { "min": 5, "max": 15, "ideal": 10 },
+      "temperature": { "min": 18, "max": 32, "ideal": 25 },
+      "humidity": { "min": 85, "max": 98, "ideal": 92 },
+      "ph": { "min": 6.0, "max": 8.0, "ideal": 7.0 },
+      "rainfall": { "min": 90, "max": 130, "ideal": 110 }
+    },
+    "description": "Orange requires subtropical climate with well-drained, deep soil.",
+    "growingPeriod": "240-365 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "High"
+  },
+  {
+    "id": 19,
+    "name": "Papaya",
+    "icon": "🍈",
+    "category": "Fruit",
+    "season": "Year-round",
+    "idealConditions": {
+      "N": { "min": 40, "max": 70, "ideal": 55 },
+      "P": { "min": 55, "max": 75, "ideal": 65 },
+      "K": { "min": 45, "max": 60, "ideal": 50 },
+      "temperature": { "min": 25, "max": 38, "ideal": 33 },
+      "humidity": { "min": 85, "max": 98, "ideal": 92 },
+      "ph": { "min": 6.0, "max": 7.5, "ideal": 6.8 },
+      "rainfall": { "min": 100, "max": 180, "ideal": 145 }
+    },
+    "description": "Papaya is a fast-growing tropical fruit with high nutritional value.",
+    "growingPeriod": "180-240 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "High"
+  },
+  {
+    "id": 20,
+    "name": "Coconut",
+    "icon": "🥥",
+    "category": "Plantation",
+    "season": "Year-round",
+    "idealConditions": {
+      "N": { "min": 15, "max": 35, "ideal": 22 },
+      "P": { "min": 5, "max": 15, "ideal": 10 },
+      "K": { "min": 25, "max": 40, "ideal": 32 },
+      "temperature": { "min": 25, "max": 35, "ideal": 28 },
+      "humidity": { "min": 85, "max": 98, "ideal": 95 },
+      "ph": { "min": 5.5, "max": 7.0, "ideal": 6.2 },
+      "rainfall": { "min": 130, "max": 200, "ideal": 175 }
+    },
+    "description": "Coconut is a tropical plantation crop with diverse commercial uses.",
+    "growingPeriod": "365+ days",
+    "waterRequirement": "High",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 21,
+    "name": "Cotton",
+    "icon": "☁️",
+    "category": "Fiber",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 100, "max": 140, "ideal": 118 },
+      "P": { "min": 40, "max": 55, "ideal": 46 },
+      "K": { "min": 15, "max": 25, "ideal": 20 },
+      "temperature": { "min": 22, "max": 38, "ideal": 30 },
+      "humidity": { "min": 70, "max": 85, "ideal": 80 },
+      "ph": { "min": 6.0, "max": 8.0, "ideal": 7.0 },
+      "rainfall": { "min": 60, "max": 120, "ideal": 80 }
+    },
+    "description": "Cotton is a major cash crop requiring warm climate and black soil.",
+    "growingPeriod": "150-180 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 22,
+    "name": "Jute",
+    "icon": "🌿",
+    "category": "Fiber",
+    "season": "Kharif",
+    "idealConditions": {
+      "N": { "min": 60, "max": 100, "ideal": 80 },
+      "P": { "min": 35, "max": 55, "ideal": 42 },
+      "K": { "min": 35, "max": 50, "ideal": 40 },
+      "temperature": { "min": 24, "max": 38, "ideal": 30 },
+      "humidity": { "min": 75, "max": 95, "ideal": 85 },
+      "ph": { "min": 6.0, "max": 7.5, "ideal": 6.8 },
+      "rainfall": { "min": 150, "max": 250, "ideal": 175 }
+    },
+    "description": "Jute is a natural fiber crop grown in warm, humid regions.",
+    "growingPeriod": "120-150 days",
+    "waterRequirement": "High",
+    "marketDemand": "Moderate"
+  },
+  {
+    "id": 23,
+    "name": "Coffee",
+    "icon": "☕",
+    "category": "Plantation",
+    "season": "Year-round",
+    "idealConditions": {
+      "N": { "min": 80, "max": 120, "ideal": 100 },
+      "P": { "min": 15, "max": 30, "ideal": 22 },
+      "K": { "min": 25, "max": 40, "ideal": 30 },
+      "temperature": { "min": 15, "max": 28, "ideal": 22 },
+      "humidity": { "min": 55, "max": 80, "ideal": 68 },
+      "ph": { "min": 6.0, "max": 7.0, "ideal": 6.5 },
+      "rainfall": { "min": 100, "max": 200, "ideal": 158 }
+    },
+    "description": "Coffee thrives in tropical highlands with shade and well-drained soil.",
+    "growingPeriod": "240-365 days",
+    "waterRequirement": "Moderate",
+    "marketDemand": "Very High"
+  },
+  {
+    "id": 24,
+    "name": "Sugarcane",
+    "icon": "🎋",
+    "category": "Cash Crop",
+    "season": "Year-round",
+    "idealConditions": {
+      "N": { "min": 80, "max": 130, "ideal": 100 },
+      "P": { "min": 20, "max": 50, "ideal": 35 },
+      "K": { "min": 45, "max": 65, "ideal": 50 },
+      "temperature": { "min": 24, "max": 38, "ideal": 30 },
+      "humidity": { "min": 70, "max": 90, "ideal": 82 },
+      "ph": { "min": 5.5, "max": 8.0, "ideal": 6.5 },
+      "rainfall": { "min": 100, "max": 200, "ideal": 150 }
+    },
+    "description": "Sugarcane is a tropical cash crop used for sugar and ethanol production.",
+    "growingPeriod": "300-365 days",
+    "waterRequirement": "Very High",
+    "marketDemand": "Very High"
+  }
+]

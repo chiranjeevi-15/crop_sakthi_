@@ -1,0 +1,110 @@
+.image-uploader {
+  width: 100%;
+}
+
+.image-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-12) var(--space-8);
+  border: 2px dashed var(--border-default);
+  border-radius: var(--radius-lg);
+  background: var(--bg-input);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  text-align: center;
+}
+
+.image-dropzone:hover,
+.image-dropzone.active {
+  border-color: var(--color-primary-500);
+  background: rgba(76, 175, 80, 0.05);
+  box-shadow: var(--shadow-glow);
+}
+
+.image-dropzone-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(76, 175, 80, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary-400);
+  margin-bottom: var(--space-2);
+}
+
+.image-dropzone h4 {
+  font-size: var(--text-lg);
+  color: var(--text-primary);
+}
+
+.image-dropzone p {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.image-dropzone-formats {
+  font-size: var(--text-xs);
+  color: var(--text-dim);
+  margin-top: var(--space-1);
+}
+
+.image-dropzone-actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.image-preview-container {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+}
+
+.image-preview {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.image-clear-btn {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.image-clear-btn:hover {
+  background: rgba(244, 67, 54, 0.8);
+}
+
+.image-preview-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-3) var(--space-4);
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-primary-300);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
