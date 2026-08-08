@@ -21,7 +21,7 @@ export const TRANSLATIONS = {
     about: 'About',
     logout: 'Logout',
     selectLanguage: 'Language',
-    
+
     // Login
     welcomeFarmer: 'Welcome Farmer',
     smartFarming: 'Smart farming through data-driven insights',
@@ -161,7 +161,7 @@ export const TRANSLATIONS = {
     about: 'हमारे बारे में',
     logout: 'लॉगआउट',
     selectLanguage: 'भाषा चुनें',
-    
+
     welcomeFarmer: 'किसान भाइयों का स्वागत है',
     smartFarming: 'डेटा आधारित तकनीक से खेती को बनाएं बेहतर',
     enterMobileSub: 'आगे बढ़ने के लिए अपना मोबाइल नंबर दर्ज करें',

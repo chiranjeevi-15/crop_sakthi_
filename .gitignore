@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.local
+server/.env
+
+# Build outputs
+dist/
+client/dist/
+
+# Database temporary files
+*.sqlite-shm
+*.sqlite-wal
+
+# Uploads
+server/uploads/*
+!server/uploads/.gitkeep
+
+# System & Logs
+.DS_Store
+*.log
